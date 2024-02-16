@@ -11,7 +11,7 @@ generates a key that you can use as deploy key for github
 ## `remix remove-ssh-key`
 delete generated ssh key by name
 
-## `remixshow-ssh-keys`
+## `remix show-ssh-keys`
 Shows ssh keys
 
 
