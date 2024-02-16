@@ -7,7 +7,7 @@ ssh into your new server as root
 
 `cd ~`
 
-`git clone https://github.com/HassanNawazHiraj/server-setup-automation.git cli`
+`git clone https://github.com/HassanNawazHiraj/remix-cli.git cli`
 
 `cd cli`
 
