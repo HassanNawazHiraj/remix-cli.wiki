@@ -37,3 +37,4 @@ Then you'll be asked to create a user. This is also recommended. You should not 
 
 This will automatically setup the ssh key login for the new user along with permissions.
 
+Now logout and ssh back in as the new user
