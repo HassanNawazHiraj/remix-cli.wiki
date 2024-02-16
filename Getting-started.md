@@ -62,4 +62,4 @@ Now you can access anywhere in the server using `remix`
 
 Try typing `remix update` or `remix help` to get list of commands
 
-[https://github.com/HassanNawazHiraj/server-setup-automation/wiki/Installing-LEMP-stack](next step) will be install LEMP stack to create php sites
+next step will be install LEMP stack to create php sites
