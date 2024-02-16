@@ -5,7 +5,7 @@ ssh into your new server as root
 
 ##  We will install the cli tool on the server
 
-`cd ~/`
+`cd ~`
 
 `git clone git@github.com:HassanNawazHiraj/server-setup-automation.git cli`
 
