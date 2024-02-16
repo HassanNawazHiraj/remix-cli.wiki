@@ -38,3 +38,26 @@ Then you'll be asked to create a user. This is also recommended. You should not 
 This will automatically setup the ssh key login for the new user along with permissions.
 
 Now logout and ssh back in as the new user
+
+## Setting up cli
+Ideally we want access to this cli everywhere on the server, rather than only on specific folder. Also typing bash with .sh is annoying as well.
+
+Since we logged in as the new user, We will clone the cli into that user's folder.
+
+`cd ~`
+
+`git clone https://github.com/HassanNawazHiraj/server-setup-automation.git cli`
+
+`cd cli`
+
+`sudo chmod +x *.sh`
+
+`bash setup-cli.sh`
+
+Enter keyword to use, leave it empty to use `remix`
+
+**Done!**
+
+Now you can access anywhere in the server using `remix`
+
+Try typing `remix update` or `remix help` to get list of commands
